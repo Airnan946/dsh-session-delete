@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tgz
+*.log
+pnpm-debug.log*
+npm-debug.log*
+.DS_Store
+.env
+.env.*
+coverage/

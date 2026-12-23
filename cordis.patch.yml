@@ -1,0 +1,4 @@
+- insert:
+    - id: session-delete
+      name: '@airnan946/dsh-session-delete'
+      config: {}

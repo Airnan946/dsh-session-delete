@@ -1,0 +1,63 @@
+{
+  "name": "@airnan946/dsh-session-delete",
+  "version": "1.0.6",
+  "description": "Delete a DeepSeek Harness session from the sidebar menu or right-click menu; confirmed deletes permanently remove its local files, workspace records and cache entries.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "session",
+    "delete"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Airnan946/dsh-session-delete.git"
+  },
+  "homepage": "https://github.com/Airnan946/dsh-session-delete#readme",
+  "bugs": {
+    "url": "https://github.com/Airnan946/dsh-session-delete/issues"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.3-alpha.2 <0.4.0"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node test/host.test.mjs && node test/client.test.mjs",
+    "test:host": "node test/host.test.mjs",
+    "test:client": "node test/client.test.mjs",
+    "pack:tgz": "npm pack --pack-destination dist"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session Delete",
+    "description": "Adds Delete Session to the Session menu with right-click support and a ⇧⌘D shortcut. Confirmed deletes permanently remove archived or idle current Sessions and their local files."
+  }
+}
