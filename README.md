@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![DSH](https://img.shields.io/badge/DSH-0.2.3--alpha.2%20~%200.3.x-2b6cb0)](package.json)
-[![Version](https://img.shields.io/badge/version-1.0.6-green)](package.json)
+[![Version](https://img.shields.io/badge/version-1.0.7-green)](package.json)
 
 为 DeepSeek Harness（DSH）补齐会话删除能力：在侧边栏会话的「…」菜单底部增加「删除会话」，支持右键直接打开菜单与快捷键触发。确认后停止运行中的工作，并永久删除该会话的本地文件、工作区记录、归档与置顶状态以及投影缓存，删除后不可恢复。
 

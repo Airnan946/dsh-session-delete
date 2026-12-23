@@ -1,6 +1,6 @@
 {
   "name": "@airnan946/dsh-session-delete",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Delete a DeepSeek Harness session from the sidebar menu or right-click menu; confirmed deletes permanently remove its local files, workspace records and cache entries.",
   "license": "Apache-2.0",
   "keywords": [
